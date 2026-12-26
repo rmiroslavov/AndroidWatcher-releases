@@ -1,9 +1,9 @@
 {
- "version": "1.0.0-rc.1",
- "build": 23,
- "url": "https://github.com/rmiroslavov/AndroidWatcher-releases/releases/download/v1.0.0-rc.1/SecurityWatch-1.0.0-rc.1.apk",
- "sha256": "458482161c99fe3675110e99c816da4edbbca9020c0e4ef247549d7a4a28d5f4",
- "size": 2261118,
+ "version": "1.0.0-rc.2",
+ "build": 25,
+ "url": "https://github.com/rmiroslavov/AndroidWatcher-releases/releases/download/v1.0.0-rc.2/SecurityWatch-1.0.0-rc.2.apk",
+ "sha256": "0e05bf452ca6d6550c402d4ee8db2ff9cc0c1b6dcc27f074d2eaff14d1e2a275",
+ "size": 2278486,
  "certificate": "4c640bc342dae1d673a9e12d2ff27e21ef4da025e96120565e9181ea6b7815f7",
  "minSdk": 26,
  "date": "2026-12-26",
@@ -14,7 +14,8 @@
    "Guard mode records every unlock while the phone is out of your hands.",
    "Alerts when the phone is switched on or its SIM card is changed.",
    "Commands by SMS for a lost phone: locate, photo, video, ring, lock.",
-   "Updates in the app, from the channels stable and release candidate."
+   "A setup guide in the app explains every step, from the permissions to the Gmail app password.",
+   "Updates in the app, from the channels stable and release candidate. Settings, passwords and history stay as they are."
   ]
  }
 }

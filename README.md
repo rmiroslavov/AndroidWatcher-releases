@@ -43,10 +43,11 @@ your phone, please [tell us](../../issues/new/choose).
 
 1. Open the newest version under [Releases](../../releases) on your phone, download `SecurityWatch-….apk` and open it.
    Android asks whether your browser may install apps; allow it.
-2. Open SecurityWatch, allow what it asks for and tap **Arm protection**.
-3. Follow the points under **Health** in the app. "Allow all the time" for the location matters most: without it, a phone
-   that was restarted can't say where it is.
-4. Set up the email under **Settings** and send a test email. Gmail and Outlook need an *app password*, the app explains how.
+2. Open SecurityWatch. Its **setup guide** takes you through everything: what to allow, how to arm it, how to get alerts by
+   email, and how to test it. You find it again under **About**.
+
+For the emails you need a Gmail account with 2-Step Verification and an *app password*, or another provider that allows
+sending by SMTP with a password. Personal Outlook and Hotmail accounts no longer do, but alerts can be sent *to* them.
 
 **If Android says "Restricted setting"** (Android 13 and newer, for apps from outside a store): open Android's Settings ›
 Apps › SecurityWatch, tap the three dots at the top and choose **Allow restricted settings**. Then try again.
