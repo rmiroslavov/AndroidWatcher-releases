@@ -3,9 +3,6 @@
 An anti-theft app for your own Android phone. When somebody enters a wrong PIN, it takes a photo, notes where the phone is
 and can send you an email with both. Free, without ads and without an account.
 
-> **There is no public version yet.** The first one will appear under [Releases](../../releases). Only download SecurityWatch from
-> this page.
-
 **[Download](../../releases)** · [Report a problem](../../issues/new/choose) ·
 [Support on Ko-fi](https://ko-fi.com/rmiroslavov)
 
