@@ -106,6 +106,8 @@ them.
 SecurityWatch is free and stays complete without paying. If it helps you, you can support its development on
 [Ko-fi](https://ko-fi.com/rmiroslavov). Thank you!
 
+The app asks for it at most every three months, on its overview and never with a notification. "Don't ask again" ends that.
+
 ## License
 
 Free to use, not open source: see [LICENSE.md](LICENSE.md). SecurityWatch is built with open source projects, listed with
