@@ -16,8 +16,11 @@ This repository holds the downloads, the license and the place to report problem
 - **Guard mode:** records every unlock while the phone is out of your hands, for a set time or until you turn it off. There
   is also a tile for the quick settings.
 - **Restart and SIM card:** an alert when the phone has been switched on or another SIM card is in it.
+- **App lock (optional):** SecurityWatch opens with your fingerprint or its own password, not with the phone's PIN. If somebody
+  changes that PIN or adds a fingerprint, only the app password counts, and you get an alert.
+- **Last alert:** when protection is turned off, you get a photo and the location first.
 - **Email alerts:** sent directly from the phone with your own mail account, also while it is locked. Large files can go to
-  your own Google Drive instead.
+  your own Google Drive instead. Without a connection they wait and go out later.
 - **Commands by SMS (optional):** `locate`, `status`, `photo`, `video`, `ring`, `lock` and `guard on/off` for a lost phone,
   each with a secret word and, if you like, only from numbers you trust.
 - **History on the phone:** everything can be seen in the app, and is deleted by itself after 30 days unless you choose
@@ -29,7 +32,8 @@ SecurityWatch is made for your own phone, not for watching somebody else.
 
 - While it is armed, a notification says so. Without the permission for notifications it records nothing.
 - Arming it takes Android's own page for device admin apps, which says what the app may do.
-- It has a normal icon and can be disarmed in the app or in Android's settings at any time.
+- It has a normal icon and can be disarmed at any time, in the app (with the app password, if you have set one) or in Android's
+  settings. It then takes one last photo, sends one last alert and says so.
 
 Installing it on the phone of somebody who doesn't know about it is against the [license](LICENSE.md) and illegal in many
 countries.
@@ -85,6 +89,9 @@ Android can't go back to an older version without uninstalling the app, which de
   reminds you.
 - Some phones stop apps in the background. Allow unrestricted battery use, the app offers it under Health.
 - With the same mobile operator, another SIM card may go unnoticed: Android doesn't let apps read its number.
+- Whoever knows the phone's PIN can deactivate and uninstall any app in Android's settings, this one too. You get an alert if the
+  phone is online at that moment. Add a second address for alerts that isn't signed in on the phone: a thief can delete what
+  arrives there.
 - It can't prevent theft or find a phone that is switched off or offline. Keep Google's *Find Hub* or your maker's service on
   as well.
 
